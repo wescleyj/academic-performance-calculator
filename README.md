@@ -34,3 +34,6 @@ A tool for students and educators to calculate academic performance using grades
 ## License
 Licensed under the MIT License. See `LICENSE` for details.
 
+## Author
+
+Wescley Júnior — [wescley.dev](https://wescley.dev)
